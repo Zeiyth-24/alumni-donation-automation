@@ -12,6 +12,18 @@ Designed to eliminate operational bottlenecks when **operational scholarship man
 
 ---
 
+## Portal UI Preview (Sanitized Sandbox Captures)
+
+### Donor Portal (`dist_donatur`) — 3-Path Identity Selection
+![Donor Portal Step 1: 3-Path Identity Selection](docs/screenshots/01_donor_portal_identity_paths.jpg)
+
+### Admin Treasury Dashboard (`dist_admin`) — Live Cash, Silent Donor Queue & BI Sync
+![Admin Treasury Dashboard: Cash Summary and Silent Donor Queue](docs/screenshots/02_admin_treasury_dashboard.png)
+
+> All gateway emails and bank pocket account numbers shown above are sanitized sandbox placeholders. Additional visual notes and companion QRIS protocol diagrams are documented in [`docs/UI_AND_VISUALS.md`](docs/UI_AND_VISUALS.md).
+
+---
+
 ## 1. Domain Context & Problem Statement
 
 Alumni scholarship foundations (`Ikatan Alumni UPI`) rely heavily on community trust and agile coordination across two distinct roles:
